@@ -1,8 +1,8 @@
-# SpeackRoom – Plataforma Colaborativa de Conversação em Inglês
+# SpeakRooms – Plataforma Colaborativa de Conversação em Inglês
 
 ## Visão Geral
 
-**SpeackRoom** é uma plataforma inovadora de prática e aprendizado de inglês que conecta pessoas para conversações em tempo real, em **salas temáticas** baseadas em interesses e níveis de fluência. Diferente dos métodos tradicionais, o SpeackRoom promove o aprendizado colaborativo entre pares, incentivando a fluência através de interações naturais e significativas.
+**SpeakRooms** é uma plataforma inovadora de prática e aprendizado de inglês que conecta pessoas para conversações em tempo real, em **salas temáticas** baseadas em interesses e níveis de fluência. Diferente dos métodos tradicionais, o SpeakRooms promove o aprendizado colaborativo entre pares, incentivando a fluência através de interações naturais e significativas.
 
 ## Missão
 
@@ -72,9 +72,21 @@ Democratizar o aprendizado de inglês por meio de conversações reais, oferecen
 - Entusiastas de idiomas e intercambistas
 - Educadores que desejam criar espaços colaborativos
 
+## Como rodar
+
+Requisitos: Docker e Docker Compose.
+
+```bash
+git clone https://github.com/Joannegton/SpeakRooms-FullStack.git
+cd SpeakRooms-FullStack
+docker compose up --build
+```
+
+O repositório é um monorepo com `frontend/` (React + Vite + TypeScript) e `backend/` (NestJS + TypeScript + DDD). Veja `DEVELOPMENT.md` para o fluxo de desenvolvimento.
+
 ## Estado Atual do Projeto
 
-O **SpeackRoom** está em fase inicial de desenvolvimento. As primeiras tarefas envolvem a configuração do frontend com React + Vite + TypeScript + Tailwind + Material UI (seguindo o Design Atômico), e do backend com NestJS + TypeScript + DDD.
+O **SpeakRooms** está em fase inicial de desenvolvimento. As primeiras tarefas envolvem a configuração do frontend com React + Vite + TypeScript + Tailwind + Material UI (seguindo o Design Atômico), e do backend com NestJS + TypeScript + DDD.
 
 ## Contribuições
 
@@ -90,4 +102,4 @@ Contribuições são muito bem-vindas! Seja você desenvolvedor, designer, educa
 
 ---
 
-**SpeackRoom: fale mais, aprenda melhor, conecte-se com o mundo.**
+**SpeakRooms: fale mais, aprenda melhor, conecte-se com o mundo.**
